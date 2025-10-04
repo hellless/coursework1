@@ -16,7 +16,7 @@ int Calculator::Mul (double a, double b)
 }
 
 //add division
-double Calculator:Div (double a, double b)
+double Calculator::Div (double a, double b)
 {    
     if(b != 0){
 	return a / b;
